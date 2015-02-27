@@ -1,4 +1,4 @@
-Modifications in file "ANTINSTALL-CONFIG.XML"
+### Modifications in file "ANTINSTALL-CONFIG.XML"
 -----------------------
 1) Create a page with a choice between "Update" or "New"
 
@@ -39,7 +39,7 @@ The target "antinstaller-determineVersion" is offered by the installer and extra
 
     ifTarget = "setInstallProperty"
 
-Modifications in file "BUILD.XML"
+### Modifications in file "BUILD.XML"
 -----------
 4) Define the following properties:
 
@@ -104,7 +104,7 @@ The target "checkPreconditionsForUpdate" checks, if all preconditions are valid.
 
 First, the component will be extracted into a temporary directory. All files that have been modified on a previous installation must not be overwritten! Afterwards the lib-directory will be removed to prevent conflicts with new libraries. At last the extracted component will be moved to the previous installation directory.
 
-The "BUILD-PATCH.XML"-file
+### The "BUILD-PATCH.XML"-file
 -----------------
 8)  Add target to build-patch.xml:
 
